@@ -1,0 +1,5 @@
+com\studentdi\xml\MainXML.class
+com\studentdi\xml\Student.class
+com\studentdi\annotation\AppConfig.class
+com\studentdi\annotation\Student.class
+com\studentdi\annotation\MainAnnotation.class

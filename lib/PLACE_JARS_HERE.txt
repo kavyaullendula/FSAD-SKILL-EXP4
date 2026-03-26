@@ -1,0 +1,11 @@
+Place the following Spring 5.3.x JAR files here:
+
+- spring-context-5.3.39.jar
+- spring-core-5.3.39.jar
+- spring-beans-5.3.39.jar
+- spring-aop-5.3.39.jar
+- spring-expression-5.3.39.jar
+- commons-logging-1.2.jar
+
+Download from: https://mvnrepository.com
+See README.md for full instructions.

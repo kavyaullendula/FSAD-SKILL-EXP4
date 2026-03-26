@@ -1,0 +1,5 @@
+D:\SKILL\SpringDI\src\main\java\com\studentdi\annotation\AppConfig.java
+D:\SKILL\SpringDI\src\main\java\com\studentdi\annotation\MainAnnotation.java
+D:\SKILL\SpringDI\src\main\java\com\studentdi\annotation\Student.java
+D:\SKILL\SpringDI\src\main\java\com\studentdi\xml\MainXML.java
+D:\SKILL\SpringDI\src\main\java\com\studentdi\xml\Student.java

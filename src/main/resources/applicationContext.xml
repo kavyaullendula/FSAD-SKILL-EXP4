@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- ============================================================ -->
+    <!--  CONSTRUCTOR INJECTION                                        -->
+    <!--  All four fields injected through the 4-arg constructor      -->
+    <!-- ============================================================ -->
+    <bean id="studentConstructor" class="com.studentdi.xml.Student">
+        <constructor-arg type="int"    value="201"/>
+        <constructor-arg type="String" value="Bob Smith"/>
+        <constructor-arg type="String" value="Electronics Engineering"/>
+        <constructor-arg type="int"    value="2"/>
+    </bean>
+
+    <!-- ============================================================ -->
+    <!--  SETTER INJECTION                                             -->
+    <!--  studentId & name via constructor; course & year via setters -->
+    <!-- ============================================================ -->
+    <bean id="studentSetter" class="com.studentdi.xml.Student">
+        <!-- Constructor provides mandatory fields -->
+        <constructor-arg type="int"    value="202"/>
+        <constructor-arg type="String" value="Carol White"/>
+        <constructor-arg type="String" value="Placeholder Course"/>
+        <constructor-arg type="int"    value="0"/>
+
+        <!-- Setters override course and year -->
+        <property name="course" value="Mechanical Engineering"/>
+        <property name="year"   value="4"/>
+    </bean>
+
+</beans>
